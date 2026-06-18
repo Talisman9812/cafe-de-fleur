@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Cafe de Fleur · Lowcountry Coffee House</title>
+  <meta name="description" content="The full Cafe de Fleur menu — espresso & signature lattes, single-source brewed coffee, Lowcountry sweet tea, Saffron Bakery pastries, and fresh quick bites in downtown Summerville." />
+  <meta name="theme-color" content="#3a2317" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="topbar__item">☕ Now brewing: Brazilian Yellow Catuaí</span>
+    <span class="topbar__dot">•</span>
+    <span class="topbar__item">Open daily · 8am–4pm</span>
+    <span class="topbar__dot">•</span>
+    <span class="topbar__item">Woman-owned &amp; locally loved</span>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="brand" aria-label="Cafe de Fleur home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40">
+            <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 20h13a5 5 0 0 1 0 10h-1m-12 0h12v2a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M30 20a4 4 0 0 1 4 0 4 4 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M19 13c-1.2 1.4-1.2 2.6 0 4M24 12c-1.2 1.4-1.2 2.6 0 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe de Fleur</span>
+          <span class="brand__sub">Lowcountry Coffee House</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="is-active">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="visit.html#order" class="btn btn--solid btn--sm">Order Now</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our Story</a>
+      <a href="visit.html">Visit</a>
+      <a href="visit.html#order" class="btn btn--solid">Order Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="pagehead__inner">
+        <p class="pagehead__crumbs"><a href="index.html">Home</a> · Menu</p>
+        <h1>The <em>Menu</em></h1>
+        <p>Pulled to order, brewed with care, and baked fresh down the street. Ask us about today's single-source pour and the Saffron Bakery drop.</p>
+      </div>
+      <svg class="pagehead__palm" viewBox="0 0 200 220" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+        <path d="M100 210V96"/>
+        <path d="M100 96C84 70 60 58 34 58M100 96C70 84 52 64 44 38M100 96C92 64 96 36 110 14M100 96C118 70 144 60 170 62M100 96C130 84 150 62 160 36M100 96c8-30 4-58-8-80"/>
+      </svg>
+    </section>
+
+    <section class="section menupage">
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Espresso</h2><span class="tag">Pulled to order</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Espresso</span><span class="mitem__price">3.25</span><span class="mitem__desc">A clean, balanced double shot of our house blend.</span></div>
+          <div class="mitem"><span class="mitem__name">Macchiato</span><span class="mitem__price">3.75</span><span class="mitem__desc">Espresso marked with a dollop of steamed milk foam.</span></div>
+          <div class="mitem"><span class="mitem__name">Cortado</span><span class="mitem__price">4.25</span><span class="mitem__desc">Equal parts espresso and warm milk. Smooth and small.</span></div>
+          <div class="mitem"><span class="mitem__name">Cappuccino</span><span class="mitem__price">4.50</span><span class="mitem__desc">Espresso, steamed milk, and a generous cap of foam.</span></div>
+          <div class="mitem"><span class="mitem__name">Café Latte</span><span class="mitem__price">4.75</span><span class="mitem__desc">Velvety steamed milk over a double shot.</span></div>
+          <div class="mitem"><span class="mitem__name">Americano</span><span class="mitem__price">3.75</span><span class="mitem__desc">Espresso lengthened with hot water. Hot or over ice.</span></div>
+        </div>
+      </div>
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Signature &amp; Seasonal</h2><span class="tag">House favorites</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Honey Lavender Latte<span class="mitem__badge">Local honey</span></span><span class="mitem__price">5.50</span><span class="mitem__desc">House lavender syrup, local wildflower honey, espresso, steamed milk.</span></div>
+          <div class="mitem"><span class="mitem__name">Southern Pecan Mocha</span><span class="mitem__price">5.75</span><span class="mitem__desc">Dark chocolate and toasted pecan over our Southern Pecan roast.</span></div>
+          <div class="mitem"><span class="mitem__name">Brown Sugar Praline Latte</span><span class="mitem__price">5.75</span><span class="mitem__desc">A nod to Charleston pralines — buttery brown sugar and vanilla.</span></div>
+          <div class="mitem"><span class="mitem__name">Classic Mocha</span><span class="mitem__price">5.25</span><span class="mitem__desc">Espresso, steamed milk, and rich dark chocolate.</span></div>
+          <div class="mitem"><span class="mitem__name">Vanilla / Caramel Latte</span><span class="mitem__price">5.25</span><span class="mitem__desc">Your latte, sweetened with house vanilla or caramel.</span></div>
+          <div class="mitem"><span class="mitem__name">Magnolia Matcha</span><span class="mitem__price">5.50</span><span class="mitem__desc">Stone-ground matcha, steamed milk, a whisper of honey.</span></div>
+        </div>
+      </div>
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Coffee Bar</h2><span class="tag">Single-source</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Brazilian Yellow Catuaí<span class="mitem__badge">Single-origin</span></span><span class="mitem__price">3.00</span><span class="mitem__desc">Our signature pour — sweet, nutty, low-acid. Bottomless in-house.</span></div>
+          <div class="mitem"><span class="mitem__name">Southern Pecan</span><span class="mitem__price">3.00</span><span class="mitem__desc">A Lowcountry favorite, warm and smooth with toasted-nut notes.</span></div>
+          <div class="mitem"><span class="mitem__name">Rotating Single-Source</span><span class="mitem__price">3.25</span><span class="mitem__desc">Ask the bar what we're featuring today.</span></div>
+          <div class="mitem"><span class="mitem__name">Pour-Over</span><span class="mitem__price">4.50</span><span class="mitem__desc">Hand-poured, cup by cup, from our current single-origin.</span></div>
+          <div class="mitem"><span class="mitem__name">Cold Brew</span><span class="mitem__price">4.50</span><span class="mitem__desc">Steeped 18 hours for a naturally sweet, mellow cup.</span></div>
+          <div class="mitem"><span class="mitem__name">Nitro Cold Brew</span><span class="mitem__price">5.25</span><span class="mitem__desc">Nitrogen-infused for a creamy, cascading pour.</span></div>
+        </div>
+      </div>
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Tea &amp; Lowcountry Sips</h2><span class="tag">Brewed daily</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Sweet Tea<span class="mitem__badge">Luzianne</span></span><span class="mitem__price">2.75</span><span class="mitem__desc">Brewed the Charleston way — bright, golden, and properly sweet.</span></div>
+          <div class="mitem"><span class="mitem__name">Unsweet Tea</span><span class="mitem__price">2.75</span><span class="mitem__desc">Fresh-brewed Luzianne for the unsweetened crowd.</span></div>
+          <div class="mitem"><span class="mitem__name">Iced Chai Latte</span><span class="mitem__price">4.75</span><span class="mitem__desc">Spiced chai and milk over ice.</span></div>
+          <div class="mitem"><span class="mitem__name">Hot Tea Selection</span><span class="mitem__price">3.00</span><span class="mitem__desc">A rotating range of black, green, and herbal blends.</span></div>
+          <div class="mitem"><span class="mitem__name">Hot Chocolate</span><span class="mitem__price">3.75</span><span class="mitem__desc">Steamed milk and rich dark chocolate. Whipped cream on request.</span></div>
+          <div class="mitem"><span class="mitem__name">Lemonade / Arnold Palmer</span><span class="mitem__price">3.25</span><span class="mitem__desc">House lemonade, or half-and-half with our sweet tea.</span></div>
+        </div>
+      </div>
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Pastries &amp; Desserts</h2><span class="tag">From Saffron Bakery</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Butter Croissant</span><span class="mitem__price">3.75</span><span class="mitem__desc">Flaky, golden, and baked fresh by our friends down the street.</span></div>
+          <div class="mitem"><span class="mitem__name">Almond Croissant</span><span class="mitem__price">4.50</span><span class="mitem__desc">Filled with almond cream and dusted with powdered sugar.</span></div>
+          <div class="mitem"><span class="mitem__name">Chocolate Croissant</span><span class="mitem__price">4.25</span><span class="mitem__desc">Dark chocolate folded into buttery layers.</span></div>
+          <div class="mitem"><span class="mitem__name">Seasonal Muffin</span><span class="mitem__price">3.50</span><span class="mitem__desc">Ask about today's bake — blueberry, banana nut, and more.</span></div>
+          <div class="mitem"><span class="mitem__name">Scone of the Day</span><span class="mitem__price">3.75</span><span class="mitem__desc">A rotating Saffron Bakery special.</span></div>
+          <div class="mitem"><span class="mitem__name">Rotating Dessert</span><span class="mitem__price mitem__price--plain">Mkt</span><span class="mitem__desc">Cakes, bars, and sweets that change with the season.</span></div>
+        </div>
+      </div>
+
+      <div class="menupage__section">
+        <div class="menupage__bar"><h2>Quick Bites</h2><span class="tag">Made fresh</span></div>
+        <div class="menupage__items">
+          <div class="mitem"><span class="mitem__name">Everything Bagel &amp; Cream Cheese</span><span class="mitem__price">3.75</span><span class="mitem__desc">Toasted and schmeared. Plain or veggie cream cheese.</span></div>
+          <div class="mitem"><span class="mitem__name">Croissant Breakfast Sandwich</span><span class="mitem__price">7.50</span><span class="mitem__desc">Egg, cheddar, and your choice of bacon or sausage on a butter croissant.</span></div>
+          <div class="mitem"><span class="mitem__name">Avocado Toast<span class="mitem__badge">Veg</span></span><span class="mitem__price">7.00</span><span class="mitem__desc">Smashed avocado, sea salt, chili flake, lemon on toasted sourdough.</span></div>
+          <div class="mitem"><span class="mitem__name">Bagel Sandwich</span><span class="mitem__price">7.25</span><span class="mitem__desc">Egg and cheese on an everything bagel. Add veggies or meat.</span></div>
+          <div class="mitem"><span class="mitem__name">Yogurt &amp; Granola Parfait</span><span class="mitem__price">5.50</span><span class="mitem__desc">Layered yogurt, house granola, and seasonal fruit.</span></div>
+          <div class="mitem"><span class="mitem__name">Quiche of the Day</span><span class="mitem__price">6.50</span><span class="mitem__desc">A savory slice that changes daily.</span></div>
+        </div>
+      </div>
+
+      <p class="menupage__note">
+        🌿 Oat, almond, and whole milk are always available — non-dairy at no extra charge.
+        Prices and offerings are samples and rotate seasonally; the live, current menu and
+        ordering are available online. Have an allergy or dietary need? Just ask — we're happy to help.
+      </p>
+
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="visit.html#order" class="btn btn--solid btn--lg">Order Ahead</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Cafe de Fleur</span>
+        <p>A Lowcountry coffee house serving single-source coffee, sweet tea, and fresh local bakes in historic downtown Summerville.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" onclick="return false;"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14 9h3l.5-3.5H14V3.6c0-1 .3-1.7 1.8-1.7H17V-.4C16.4-.5 15.4-.6 14.3-.6 11.9-.6 10.3.9 10.3 3.4v2H7.5V9h2.8v9H14z" transform="translate(0 3)"/></svg></a>
+          <a href="#" aria-label="Instagram" onclick="return false;"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>100 W Richardson Ave, Ste C<br />Summerville, SC 29483</p>
+        <p>Open daily · 8am–4pm</p>
+      </div>
+      <div class="footer__col">
+        <h4>Stay in touch</h4>
+        <p>cafedefleursummerville.com<br />(843) 871–2886</p>
+        <a href="visit.html#order" class="btn btn--solid btn--sm">Order Now</a>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year"></span> Cafe de Fleur · A woman-owned local business</span>
+      <span>Made with ☕ in Summerville</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

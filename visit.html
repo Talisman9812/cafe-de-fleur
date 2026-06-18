@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit &amp; Order — Cafe de Fleur · Lowcountry Coffee House</title>
+  <meta name="description" content="Find Cafe de Fleur in historic downtown Summerville, SC — hours, location, contact, and how to order ahead for pickup." />
+  <meta name="theme-color" content="#3a2317" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="topbar__item">☕ Now brewing: Brazilian Yellow Catuaí</span>
+    <span class="topbar__dot">•</span>
+    <span class="topbar__item">Open daily · 8am–4pm</span>
+    <span class="topbar__dot">•</span>
+    <span class="topbar__item">Woman-owned &amp; locally loved</span>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="brand" aria-label="Cafe de Fleur home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40">
+            <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 20h13a5 5 0 0 1 0 10h-1m-12 0h12v2a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M30 20a4 4 0 0 1 4 0 4 4 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M19 13c-1.2 1.4-1.2 2.6 0 4M24 12c-1.2 1.4-1.2 2.6 0 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe de Fleur</span>
+          <span class="brand__sub">Lowcountry Coffee House</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="visit.html" class="is-active">Visit</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#order" class="btn btn--solid btn--sm">Order Now</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our Story</a>
+      <a href="visit.html">Visit</a>
+      <a href="#order" class="btn btn--solid">Order Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="pagehead__inner">
+        <p class="pagehead__crumbs"><a href="index.html">Home</a> · Visit</p>
+        <h1>Come <em>Visit</em></h1>
+        <p>In the heart of historic downtown Summerville — steps from Hutchinson Square, right in front of the World's Largest Sweet Tea.</p>
+      </div>
+      <svg class="pagehead__palm" viewBox="0 0 200 220" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+        <path d="M100 210V96"/>
+        <path d="M100 96C84 70 60 58 34 58M100 96C70 84 52 64 44 38M100 96C92 64 96 36 110 14M100 96C118 70 144 60 170 62M100 96C130 84 150 62 160 36M100 96c8-30 4-58-8-80"/>
+      </svg>
+    </section>
+
+    <!-- Location + map -->
+    <section class="section">
+      <div class="location__grid">
+        <div class="location__copy reveal">
+          <p class="eyebrow">Find us</p>
+          <h2 class="section__title">In the heart of downtown</h2>
+          <p>
+            We're located in the heart of historic downtown Summerville — just steps
+            from Hutchinson Square and right in front of the monument to the
+            World's Largest Sweet Tea. You truly can't miss us.
+          </p>
+          <ul class="location__facts">
+            <li>
+              <span class="location__ico" aria-hidden="true">📍</span>
+              <span><strong>Address</strong>100 W Richardson Ave, Ste C<br />Summerville, SC 29483</span>
+            </li>
+            <li>
+              <span class="location__ico" aria-hidden="true">🅿️</span>
+              <span><strong>Parking</strong>Free street &amp; square parking nearby<br />A short, shady walk from anywhere downtown</span>
+            </li>
+            <li>
+              <span class="location__ico" aria-hidden="true">✉️</span>
+              <span><strong>Say hello</strong>cafedefleursummerville.com<br />(843) 871–2886</span>
+            </li>
+          </ul>
+          <a href="#order" class="btn btn--solid">Order Ahead</a>
+        </div>
+
+        <div class="location__map reveal" aria-label="Stylized map of downtown Summerville">
+          <div class="map">
+            <svg viewBox="0 0 400 360" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="360" fill="#e9e0d2"/>
+              <g stroke="#d6c6ac" stroke-width="10">
+                <line x1="0" y1="90" x2="400" y2="90"/>
+                <line x1="0" y1="200" x2="400" y2="200"/>
+                <line x1="0" y1="300" x2="400" y2="300"/>
+                <line x1="90" y1="0" x2="90" y2="360"/>
+                <line x1="220" y1="0" x2="220" y2="360"/>
+                <line x1="320" y1="0" x2="320" y2="360"/>
+              </g>
+              <rect x="100" y="100" width="100" height="90" rx="6" fill="#cdbf9f"/>
+              <text x="150" y="150" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#6b5a3e">Hutchinson Sq.</text>
+              <circle cx="250" cy="160" r="13" fill="#7a4a2b"/>
+              <circle cx="250" cy="160" r="13" fill="none" stroke="#3a2317" stroke-width="2"/>
+            </svg>
+            <div class="map__pin">
+              <span class="map__pin-dot"></span>
+              <span class="map__pin-label">Cafe de Fleur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours + Order -->
+    <section class="section" style="padding-top:0;">
+      <div class="visit__grid">
+        <div class="reveal">
+          <p class="eyebrow">When we're open</p>
+          <h2 class="section__title">Hours</h2>
+          <ul class="hours" id="hours" style="margin-top:1.6rem;">
+            <li data-day="1"><span class="hours__day">Monday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="2"><span class="hours__day">Tuesday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="3"><span class="hours__day">Wednesday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="4"><span class="hours__day">Thursday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="5"><span class="hours__day">Friday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="6"><span class="hours__day">Saturday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+            <li data-day="0"><span class="hours__day">Sunday</span><span class="hours__time">8:00am – 4:00pm</span></li>
+          </ul>
+          <p style="color:var(--muted);margin-top:1rem;font-size:0.92rem;">Holiday hours may vary — follow along on social for the latest.</p>
+        </div>
+
+        <div class="orderbox reveal" id="order">
+          <h2>Order ahead &amp; skip the line</h2>
+          <p>Build your order online and we'll have it waiting at the counter the moment you walk in.</p>
+          <a href="#" class="btn btn--cream btn--lg" onclick="return false;">Start an Online Order</a>
+          <div class="orderbox__channels">
+            <div class="orderbox__channel">
+              <span class="ico">🥡</span>
+              <span><strong>Pickup</strong><span>Order online, grab it at the counter — usually ready in 10–15 min.</span></span>
+            </div>
+            <div class="orderbox__channel">
+              <span class="ico">🚶</span>
+              <span><strong>Walk-in</strong><span>Always welcome. Pull up a chair and stay a while.</span></span>
+            </div>
+            <div class="orderbox__channel">
+              <span class="ico">🎉</span>
+              <span><strong>Catering &amp; events</strong><span>Coffee for your office or gathering? Email us to plan it.</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section class="order">
+      <div class="order__inner reveal">
+        <p class="eyebrow eyebrow--light">Stay in the loop</p>
+        <h2 class="order__title">Get our weekly roast &amp; pastry drop</h2>
+        <p class="order__lede">One friendly email a week — what's brewing, what Saffron baked, and the occasional Lowcountry surprise.</p>
+        <form class="waitlist" id="waitlist" novalidate>
+          <label for="email" class="waitlist__label">Join the list</label>
+          <div class="waitlist__row">
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            <button type="submit" class="btn btn--solid">Notify me</button>
+          </div>
+          <p class="waitlist__msg" id="waitlistMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="section__head reveal">
+        <p class="eyebrow">Good to know</p>
+        <h2 class="section__title">Frequently asked</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Do you have non-dairy milk?</summary>
+          <p>Always. Oat, almond, and whole milk are available for any drink — non-dairy at no extra charge.</p>
+        </details>
+        <details>
+          <summary>Is there Wi-Fi and seating to work?</summary>
+          <p>Yes — free Wi-Fi and a comfortable dining area with plenty of seating. Meet a friend, bring the family, or post up with your laptop for a bit.</p>
+        </details>
+        <details>
+          <summary>Where does your coffee come from?</summary>
+          <p>We feature single-source roasts like our Brazilian Yellow Catuaí and Southern Pecan, plus rotating flavored and single-origin coffees. Ask the bar what's on today.</p>
+        </details>
+        <details>
+          <summary>Who makes your pastries?</summary>
+          <p>Our pastries and desserts come from our friends at the local Saffron Bakery — baked fresh and rotating regularly.</p>
+        </details>
+        <details>
+          <summary>Can you cater an event?</summary>
+          <p>We'd love to. Give us a call at <a href="tel:+18438712886" style="color:var(--caramel);font-weight:600;">(843) 871&ndash;2886</a> or stop by with your date, headcount, and what you have in mind.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Cafe de Fleur</span>
+        <p>A Lowcountry coffee house serving single-source coffee, sweet tea, and fresh local bakes in historic downtown Summerville.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" onclick="return false;"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14 9h3l.5-3.5H14V3.6c0-1 .3-1.7 1.8-1.7H17V-.4C16.4-.5 15.4-.6 14.3-.6 11.9-.6 10.3.9 10.3 3.4v2H7.5V9h2.8v9H14z" transform="translate(0 3)"/></svg></a>
+          <a href="#" aria-label="Instagram" onclick="return false;"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>100 W Richardson Ave, Ste C<br />Summerville, SC 29483</p>
+        <p>Open daily · 8am–4pm</p>
+      </div>
+      <div class="footer__col">
+        <h4>Stay in touch</h4>
+        <p>cafedefleursummerville.com<br />(843) 871–2886</p>
+        <a href="#order" class="btn btn--solid btn--sm">Order Now</a>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year"></span> Cafe de Fleur · A woman-owned local business</span>
+      <span>Made with ☕ in Summerville</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
