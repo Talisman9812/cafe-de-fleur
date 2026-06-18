@@ -40,6 +40,29 @@ This is a plain static site — it works on any static host:
 - **Netlify / Cloudflare Pages:** drag-and-drop this folder, or connect the repo
   (no build command, publish directory = root).
 
+## Adding the real photos
+
+The home page has a **"Step into the café" gallery** and the hero/about use SVG
+art. The gallery currently shows **demo coffee photos** (hot-linked from Unsplash)
+purely as placeholders, each with a branded gradient fallback if an image doesn't
+load. To use the real Cafe de Fleur photos:
+
+1. Make an `images/` folder in the repo and add your photos (e.g. `espresso.jpg`,
+   `pastries.jpg`, `interior.jpg`, `pourover.jpg`, `bagels.jpg`, `tea.jpg`).
+2. In `index.html`, find the six `<figure class="gtile">` blocks and replace each
+   `src="https://images.unsplash.com/..."` with `src="images/espresso.jpg"`, etc.
+3. Update each `alt=""` and `<figcaption>` to match.
+
+That's it — the layout, hover zoom, and captions all stay the same. Landscape
+photos around 1200×900 look best. (If you saved the old site's photos to your
+phone, just drop them into `images/` with those filenames.)
+
+## The map
+
+The Location/Visit sections embed a live **Google Map** of
+100 W Richardson Ave, Ste C, Summerville, SC — no API key required. To re-center
+it on a different address, edit the `q=` value in the map `<iframe src="...">`.
+
 ## Customize before launch
 
 All copy, hours, address, phone, and prices are **placeholders** — swap in the real

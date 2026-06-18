@@ -250,6 +250,48 @@
       </div>
     </section>
 
+    <!-- ░░ Gallery ░░ -->
+    <section class="section gallery" id="gallery">
+      <div class="section__head reveal">
+        <p class="eyebrow">A look inside</p>
+        <h2 class="section__title">Step into the café</h2>
+        <p class="section__lede">Warm light, good coffee, and a seat with your name on it. Here's a taste of the room.</p>
+      </div>
+      <div class="gallery__grid reveal">
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">☕</span>
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=70" alt="Espresso drink with latte art" loading="lazy" onerror="this.remove()" />
+          <figcaption>Espresso, pulled to order</figcaption>
+        </figure>
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">🥐</span>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=70" alt="Fresh croissants and pastries" loading="lazy" onerror="this.remove()" />
+          <figcaption>Fresh bakes from Saffron Bakery</figcaption>
+        </figure>
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">🪟</span>
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="Cozy coffee shop seating area" loading="lazy" onerror="this.remove()" />
+          <figcaption>A comfortable place to linger</figcaption>
+        </figure>
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">🫖</span>
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=70" alt="Pour-over coffee being brewed" loading="lazy" onerror="this.remove()" />
+          <figcaption>Single-source, hand-poured</figcaption>
+        </figure>
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">🥯</span>
+          <img src="https://images.unsplash.com/photo-1592845345881-2a4b4f86b0a8?auto=format&fit=crop&w=800&q=70" alt="Bagels and quick bites" loading="lazy" onerror="this.remove()" />
+          <figcaption>Bagels &amp; quick bites</figcaption>
+        </figure>
+        <figure class="gtile">
+          <span class="gtile__art" aria-hidden="true">🧋</span>
+          <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=800&q=70" alt="Iced coffee and sweet tea" loading="lazy" onerror="this.remove()" />
+          <figcaption>Sweet tea &amp; cold brew</figcaption>
+        </figure>
+      </div>
+      <p class="gallery__note reveal">Demo photos shown — drop in real Cafe de Fleur shots anytime (see the README).</p>
+    </section>
+
     <!-- ░░ Menu highlights ░░ -->
     <section class="section menu" id="menu">
       <div class="section__head reveal">
@@ -367,29 +409,14 @@
           <a href="#order" class="btn btn--solid">Order Now</a>
         </div>
 
-        <div class="location__map reveal" aria-label="Stylized map of downtown Summerville">
+        <div class="location__map reveal">
           <div class="map">
-            <svg viewBox="0 0 400 360" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-              <rect width="400" height="360" fill="#e9e0d2"/>
-              <g stroke="#d6c6ac" stroke-width="10">
-                <line x1="0" y1="90" x2="400" y2="90"/>
-                <line x1="0" y1="200" x2="400" y2="200"/>
-                <line x1="0" y1="300" x2="400" y2="300"/>
-                <line x1="90" y1="0" x2="90" y2="360"/>
-                <line x1="220" y1="0" x2="220" y2="360"/>
-                <line x1="320" y1="0" x2="320" y2="360"/>
-              </g>
-              <rect x="100" y="100" width="100" height="90" rx="6" fill="#cdbf9f"/>
-              <text x="150" y="150" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#6b5a3e">Hutchinson Sq.</text>
-              <circle cx="250" cy="160" r="13" fill="#7a4a2b"/>
-              <circle cx="250" cy="160" r="13" fill="none" stroke="#3a2317" stroke-width="2"/>
-              <path d="M250 175c-10 12-18 20-18 30a18 18 0 0 0 36 0c0-10-8-18-18-30z" fill="#7a4a2b" opacity="0.18"/>
-            </svg>
-            <div class="map__pin">
-              <span class="map__pin-dot"></span>
-              <span class="map__pin-label">Cafe de Fleur</span>
-            </div>
+            <iframe
+              title="Map to Cafe de Fleur, 100 W Richardson Ave, Summerville, SC"
+              src="https://www.google.com/maps?q=Cafe%20de%20Fleur,%20100%20W%20Richardson%20Ave,%20Summerville,%20SC%2029483&z=16&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           </div>
+          <a class="map__link" href="https://www.google.com/maps/search/?api=1&query=Cafe%20de%20Fleur%2C%20100%20W%20Richardson%20Ave%2C%20Summerville%2C%20SC%2029483" target="_blank" rel="noopener">Open in Google Maps →</a>
         </div>
       </div>
     </section>
